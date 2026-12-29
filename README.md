@@ -1,3 +1,5 @@
+
+
 <h1 align="center">Hi, I am Hariharan K 👋</h1>
 
 <p align="center">
@@ -36,8 +38,10 @@
 
 ## 🤝 Connect With Me
 I'm interested in collaborating on embedded systems, firmware development, IoT, and robotics projects.
-- 📧 Email: [Your Email]
-- 💼 LinkedIn: [Your LinkedIn URL]
+
+<a href="mailto:hariharan.io7331@gmail.com">
+  <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+</a>
 
 **Always learning. Always building. Always experimenting with hardware.**
 
