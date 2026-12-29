@@ -1,120 +1,43 @@
-# Hi, I'm an Embedded Systems Engineer 👋
+<h1 align="center">Hi, I am Hariharan K 👋</h1>
 
-### Embedded Firmware | STM32 | ESP32 | Bare-Metal Development | IoT & Robotics
+<p align="center">
+  <b>Embedded Firmware | STM32 | ESP32 | Bare-Metal Development | IoT & Robotics</b><br/>
+</p>
 
-I'm an Electronics and Communication Engineering graduate passionate about developing embedded systems, firmware, and hardware-integrated solutions.
+### 🚀 What I am up to
 
-I enjoy working close to the hardware, understanding microcontroller architectures, configuring peripherals at register level, and developing firmware that connects software with the real world.
+- 🎓 Electronics and Communication Engineering graduate.
+- 💻 Interested in embedded firmware and hardware development.
+- ⚙️ Working with STM32, ESP32 and microcontroller peripherals.
+- 🤖 Exploring IoT, robotics and industrial automation.
 
-My focus is on building practical embedded applications, developing reusable drivers, and exploring the intersection of embedded systems, automation, IoT, and robotics.
 
----
+### 💻 I code in
+<p>
+  <img src="https://skillicons.dev/icons?i=c,cpp,python,linux" />
+  <img src="https://skillicons.dev/icons?i=vscode,git,arduino" />
+</p>
 
-## 🛠️ Technical Skills
+<p>
+  <img src="https://img.shields.io/badge/STM32-03234B?style=for-the-badge&logo=stmicroelectronics&logoColor=white" />
+  <img src="https://img.shields.io/badge/ESP32-E7352C?style=for-the-badge&logo=espressif&logoColor=white" />
+  <img src="https://img.shields.io/badge/Microchip%20Technology-CC0000?style=for-the-badge&logo=microchiptechnology&logoColor=white" />
+</p>
 
-**Programming Languages**
-- Embedded C
-- C
-- Python (Basic)
+### 🛠️ Tools I Use
+<p>
+  <img src="https://img.shields.io/badge/STM32CubeIDE-03234B?style=for-the-badge&logo=stmicroelectronics&logoColor=white" />
+  <img src="https://img.shields.io/badge/Proteus-00599C?style=for-the-badge&logoColor=white" />
+  <img src="https://img.shields.io/badge/KiCad-314CB0?style=for-the-badge&logo=kicad&logoColor=white" />
+  <img src="https://img.shields.io/badge/SOLIDWORKS-FF0000?style=for-the-badge&logo=dassaultsystemes&logoColor=white" />
+  <img src="https://img.shields.io/badge/FreeCAD-418FCE?style=for-the-badge&logo=freecad&logoColor=white" />
+</p>
 
-**Microcontrollers & Platforms**
-- STM32 (STM32F4 Series)
-- ESP32 / ESP32-C3
-- PIC Microcontrollers
-- Arduino
 
-**Embedded Development**
-- Bare-Metal Firmware Development
-- Register-Level Programming
-- Peripheral Driver Development
-- Interrupt Handling
-- Timers, PWM and ADC
-- GPIO Configuration
-- UART, SPI, I2C and I2S
-
-**Communication Protocols**
-- UART
-- I2C
-- SPI
-- I2S
-- RS232 / RS485
-- ESP-NOW
-
-**Hardware & Tools**
-- STM32CubeIDE
-- Proteus
-- KiCad
-- EasyEDA
-- Git & GitHub
-- Logic Analyzer and Oscilloscope
-
----
-
-## 🚀 Featured Projects
-
-### 1. STM32F412 Bare-Metal Driver Development
-Developing a reusable peripheral driver library for STM32F412ZG using direct register-level programming without relying on HAL.
-
-- GPIO, RCC, ADC and Timer drivers
-- UART and I2C communication
-- Interrupt and NVIC configuration
-- I2S peripheral integration
-- INMP441 MEMS microphone interfacing
-
-### 2. SoundSync – STM32 Audio Processing
-An embedded audio project using STM32F412ZG and an INMP441 I2S MEMS microphone.
-
-- I2S peripheral configuration
-- Audio sample acquisition
-- Audio amplitude monitoring
-- Sound-responsive LED control
-- UART-based serial monitoring
-
-### 3. RelaySync – Wireless Relay Control
-A wireless relay automation system using STM32F412ZG and ESP32-C3.
-
-- ESP-NOW wireless communication
-- Multiple relay node control
-- STM32-to-ESP32 UART communication
-- Python-based serial control interface
-
-### 4. STM32 TFT Display Development
-Working on an 8-bit parallel TFT display interface with STM32F412ZG.
-
-- ILI9341 display driver
-- LCD graphics and text rendering
-- Display rotation
-- Touchscreen interfacing
-
----
-
-## 📚 Currently Learning
-
-- Advanced STM32 Architecture and Peripherals
-- Bare-Metal Driver Development
-- ARM Cortex-M4 Architecture
-- RTOS and Embedded Multitasking
-- PCB Design and Hardware Debugging
-- IoT and Wireless Communication
-- Robotics and Automation
-
----
-
-## 🎯 Engineering Interests
-
-- Embedded Firmware Development
-- Microcontroller Architecture
-- Hardware-Software Integration
-- Industrial Automation
-- IoT Systems
-- Robotics
-- Electronic Product Development
-
----
-
-## 🤝 Let's Connect
-
+## 🤝 Connect With Me
 I'm interested in collaborating on embedded systems, firmware development, IoT, and robotics projects.
+- 📧 Email: [Your Email]
+- 💼 LinkedIn: [Your LinkedIn URL]
 
 **Always learning. Always building. Always experimenting with hardware.**
 
