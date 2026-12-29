@@ -4,12 +4,6 @@
 </p>
 
 
-<h1 align="center">Hi, I am Hariharan K 👋</h1>
-
-<p align="center">
-  <b>Embedded Firmware | STM32 | ESP32 | Bare-Metal Development | IoT & Robotics</b><br/>
-</p>
-
 ### 🚀 What I am up to
 
 - 🎓 Electronics and Communication Engineering graduate.
