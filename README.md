@@ -1,4 +1,8 @@
 
+<p align="center">
+  <img src="assets/banner.png" width="100%" alt="Embedded Systems Engineering Banner">
+</p>
+
 
 <h1 align="center">Hi, I am Hariharan K 👋</h1>
 
