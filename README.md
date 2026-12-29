@@ -1,6 +1,6 @@
 
 <p align="center">
-  <img src="assets/banner.png" width="100%" alt="Embedded Systems Engineering Banner">
+  <img src="assits/banner.gif" width="100%" alt="Embedded Systems Engineer Banner">
 </p>
 
 
