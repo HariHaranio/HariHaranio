@@ -61,6 +61,7 @@ I'm interested in collaborating on embedded systems, firmware development, IoT, 
 <a href="mailto:hariharan.io7331@gmail.com">
   <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
 </a>
- 
-**Always learning. Always building. Always experimenting with hardware.**
- 
+
+<p align="center">
+  <strong>Always learning. Always building. Always experimenting with hardware.</strong>
+</p>
